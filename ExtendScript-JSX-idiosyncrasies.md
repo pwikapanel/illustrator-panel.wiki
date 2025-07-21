@@ -2,6 +2,7 @@
 
 - a function declaration like `const isValid =(doc)=> {` will throw an error
 - `if (str.includes('foo'))` throws an error
+- `let x=2` throws an error
 
 #### random stuff
 
