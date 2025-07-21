@@ -1,0 +1,1 @@
+An image stored in a Creative Cloud library will be copied to the `Links` folder, but even bitmapped images will be stored as `.ai` files.
