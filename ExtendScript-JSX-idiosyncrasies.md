@@ -1,5 +1,11 @@
-- `break;` and `continue;` must have a semicolon or an error will be thrown
+#### unsupported techniques
+
 - a function declaration like `const isValid =(doc)=> {` will throw an error
+- `if (str.includes('foo'))` throws an error
+
+#### random stuff
+
+- `break;` and `continue;` must have a semicolon or an error will be thrown
 
 #### errors
 
