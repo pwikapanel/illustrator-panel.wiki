@@ -1,5 +1,5 @@
 - `break;` and `continue;` must have a semicolon or an error will be thrown
-- a function declaration like `//const isValid =(doc)=> {` will throw an error
+- a function declaration like `const isValid =(doc)=> {` will throw an error
 
 #### errors
 
