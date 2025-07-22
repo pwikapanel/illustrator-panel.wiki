@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/52204043/where-is-the-perfect-reference-of-adobe-illustrator-script
