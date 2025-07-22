@@ -1,8 +1,9 @@
 #### unsupported techniques
 
-- a function declaration like `const isValid =(doc)=> {` will throw an error
-- `if (str.includes('foo'))` throws an error
-- `let x=2` throws an error
+- `const isValid =(doc)=> {`
+- `if (str.includes('foo'))`
+- `let x=2`
+- `a.push(...b)`
 
 #### random stuff
 
