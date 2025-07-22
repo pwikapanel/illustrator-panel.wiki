@@ -1,0 +1,1 @@
+When removing several layers and unlocking *all* layers, a single instance of `app.undo()` suffices to restore the document to its initial state.
