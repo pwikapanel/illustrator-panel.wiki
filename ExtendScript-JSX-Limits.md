@@ -4,6 +4,7 @@
 - `if (str.includes('foo'))`
 - `let x=2`
 - `a.push(...b)`
+- `str.replaceAll('before', 'after')`
 
 #### random stuff
 
