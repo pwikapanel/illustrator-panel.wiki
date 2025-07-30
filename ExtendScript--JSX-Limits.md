@@ -5,6 +5,7 @@
 - `let x=2`
 - `a.push(...b)`
 - `str.replaceAll('before', 'after')`
+- `typeof varName`
 
 #### random stuff
 
